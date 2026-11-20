@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <header class="page-header">
+            <p class="eyebrow">GET STARTED</p>
+            <h1>Personal Information</h1>
+            <p>Fill in the form to unlock your profile.</p>
+        </header>
+
+        <form class="form-card">
+            <p class="required-note" id="required-note">Fields marked with * are required.</p>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label for="full-name">Full name <span class="required-marker" aria-hidden="true">*</span></label>
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="fullName"
+                        placeholder="e.g. Alex Morgan"
+                        autocomplete="name"
+                        aria-describedby="required-note"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="email">Email address <span class="required-marker" aria-hidden="true">*</span></label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        aria-describedby="required-note"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="At least 8 characters"
+                        minlength="8"
+                        autocomplete="new-password"
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="13" max="120" placeholder="e.g. 21">
+                </div>
+
+                <fieldset class="field field-full">
+                    <legend>Gender</legend>
+                    <div class="choice-row">
+                        <label class="choice" for="gender-woman">
+                            <input type="radio" id="gender-woman" name="gender" value="woman">
+                            <span>Woman</span>
+                        </label>
+                        <label class="choice" for="gender-man">
+                            <input type="radio" id="gender-man" name="gender" value="man">
+                            <span>Man</span>
+                        </label>
+                        <label class="choice" for="gender-nonbinary">
+                            <input type="radio" id="gender-nonbinary" name="gender" value="nonbinary">
+                            <span>Non-binary</span>
+                        </label>
+                        <label class="choice" for="gender-prefer-not-to-say">
+                            <input type="radio" id="gender-prefer-not-to-say" name="gender" value="prefer-not-to-say">
+                            <span>Prefer not to say</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="birthday">Date of birth</label>
+                    <input type="date" id="birthday" name="birthday">
+                </div>
+
+                <div class="field">
+                    <label for="country">Country</label>
+                    <select id="country" name="country">
+                        <option value="" selected disabled>Select your country</option>
+                        <option value="cambodia">Cambodia</option>
+                        <option value="singapore">Singapore</option>
+                        <option value="vietnam">Vietnam</option>
+                        <option value="united-states">United States</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="field field-full">
+                    <label for="bio">About you</label>
+                    <textarea id="bio" name="bio" rows="4" placeholder="Tell us a little about yourself"></textarea>
+                </div>
+
+                <div class="field field-full">
+                    <label class="choice" for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                        <span>Subscribe to the newsletter</span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit">Create profile</button>
+        </form>
+    </main>
+</body>
+</html>

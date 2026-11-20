@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+}
+
+.wrapper {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.item {
+    background-color: rgb(67, 212, 212);
+    border: 1px solid black;
+    padding: 10px;
+}
+
+@media (max-width: 1000px) {
+    .wrapper {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 16px;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wrapper {
+        grid-template-columns: 1fr;
+        padding: 12px;
+        gap: 6px;
+    }
+}
